@@ -1,0 +1,82 @@
+
+> backend@0.0.1 start:dev
+> nest start --watch
+
+[2J[3J[H[[90m12:18:03 PM[0m] Starting compilation in watch mode...
+
+[[90m12:18:06 PM[0m] Found 0 errors. Watching for file changes.
+
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +11ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +5ms[39m
+query: PRAGMA foreign_keys = OFF
+query: BEGIN TRANSACTION
+query: SELECT * FROM "sqlite_master" WHERE "type" = 'table' AND "name" IN ('users','tenants','chats')
+query: SELECT * FROM "sqlite_master" WHERE "type" = 'index' AND "tbl_name" IN ('users','tenants','chats')
+query: PRAGMA table_xinfo("chats")
+query: PRAGMA index_list("chats")
+query: PRAGMA foreign_key_list("chats")
+query: PRAGMA table_xinfo("users")
+query: PRAGMA index_list("users")
+query: PRAGMA foreign_key_list("users")
+query: PRAGMA table_xinfo("tenants")
+query: PRAGMA index_list("tenants")
+query: PRAGMA foreign_key_list("tenants")
+query: PRAGMA index_info("sqlite_autoindex_tenants_3")
+query: PRAGMA index_info("sqlite_autoindex_tenants_2")
+query: SELECT * FROM "sqlite_master" WHERE "type" = 'table' AND "name" = 'typeorm_metadata'
+query: COMMIT
+query: PRAGMA foreign_keys = ON
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +25ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mCommonModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTenantModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUserModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mChatModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppController {/}:[39m[38;5;3m +12ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/auth}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/login, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/create-tenant, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/profile, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/auth/logout, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mTenantController {/tenants}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tenants, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tenants, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tenants/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tenants/subdomain/:subdomain, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tenants/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tenants/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tenants/:id/users, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tenants/:id/settings, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/tenants/:id/saml, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mUserController {/users}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, PATCH} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/users/:id/change-password, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mChatController {/chat}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/chat, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/chat, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/chat/stats, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/chat/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/chat/:id, DELETE} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 13385  - [39m08/20/2025, 12:18:07 PM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +2ms[39m
+Application is running on: http://localhost:12000
+query: SELECT "Tenant"."id" AS "Tenant_id", "Tenant"."name" AS "Tenant_name", "Tenant"."subdomain" AS "Tenant_subdomain", "Tenant"."domain" AS "Tenant_domain", "Tenant"."isActive" AS "Tenant_isActive", "Tenant"."samlConfig" AS "Tenant_samlConfig", "Tenant"."settings" AS "Tenant_settings", "Tenant"."createdAt" AS "Tenant_createdAt", "Tenant"."updatedAt" AS "Tenant_updatedAt" FROM "tenants" "Tenant" WHERE (("Tenant"."subdomain" = ?) AND ("Tenant"."isActive" = ?)) LIMIT 1 -- PARAMETERS: ["work-1-vakwngkspbphhrcx",1]
+query: SELECT "Tenant"."id" AS "Tenant_id", "Tenant"."name" AS "Tenant_name", "Tenant"."subdomain" AS "Tenant_subdomain", "Tenant"."domain" AS "Tenant_domain", "Tenant"."isActive" AS "Tenant_isActive", "Tenant"."samlConfig" AS "Tenant_samlConfig", "Tenant"."settings" AS "Tenant_settings", "Tenant"."createdAt" AS "Tenant_createdAt", "Tenant"."updatedAt" AS "Tenant_updatedAt" FROM "tenants" "Tenant" WHERE (("Tenant"."subdomain" = ?) AND ("Tenant"."isActive" = ?)) LIMIT 1 -- PARAMETERS: ["work-1-vakwngkspbphhrcx",1]
+query: SELECT "Tenant"."id" AS "Tenant_id", "Tenant"."name" AS "Tenant_name", "Tenant"."subdomain" AS "Tenant_subdomain", "Tenant"."domain" AS "Tenant_domain", "Tenant"."isActive" AS "Tenant_isActive", "Tenant"."samlConfig" AS "Tenant_samlConfig", "Tenant"."settings" AS "Tenant_settings", "Tenant"."createdAt" AS "Tenant_createdAt", "Tenant"."updatedAt" AS "Tenant_updatedAt" FROM "tenants" "Tenant" WHERE (("Tenant"."subdomain" = ?) AND ("Tenant"."isActive" = ?)) LIMIT 1 -- PARAMETERS: ["work-1-vakwngkspbphhrcx",1]
